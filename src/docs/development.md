@@ -71,7 +71,7 @@ Then pack the package into a project and run its lint:
 npm pack
 # in the project
 npm install --save-dev ../stylelint-config/react-ui-org-stylelint-config-<version>.tgz
-npm run stylelint
+npm run lint:stylelint
 ```
 
 Keep in mind that `npm install ../stylelint-config` links the directory
