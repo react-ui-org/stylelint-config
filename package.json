@@ -70,7 +70,7 @@
     "stylelint": "^17.6.0"
   },
   "devDependencies": {
-    "@react-ui-org/eslint-config": "^1.1.0",
+    "@react-ui-org/eslint-config": "^2.0.0",
     "eslint": "^9.39.5",
     "markdownlint-cli2": "^0.24.1",
     "stylelint": "^17.16.0"
